@@ -1,0 +1,20 @@
+Fleet Tracking System (Logistics)
+Objective: Manage a company's delivery vehicles and maintenance schedules.
+
+Business Scenario: A logistics firm wants to track their trucks. They need to add new vehicles, see which trucks are currently "In Service," update the mileage after a trip, and decommission old vehicles.
+
+Schema Fields:
+
+vin: String (Unique Vehicle Identification Number)
+
+model: String (e.g., "Ford F-150")
+
+status: String (Options: "Available", "In Transit", "Maintenance")
+
+mileage: Number
+
+lastOilChange: Date
+
+driverAssigned: String
+
+import "bootstrap/dist/css/bootstrap.min.css";
